@@ -6,3 +6,4 @@ Ensuite, suivez ces étapes:
 - [x] Quoicoubeh
 - [ ] Baka
 - [ ] Apagnan 
+1.1. Les options Baka et Apagnan sont secondaires elles ne sont là que pour l'aspect esthétique du logiciel.
