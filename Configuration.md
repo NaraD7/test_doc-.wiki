@@ -3,6 +3,6 @@
 
 Ensuite, suivez ces étapes:
 1. Lors de l'installation le logiciel vous demandera les options que vous voulez, activez obligatoirement l'option " quoicoubeh" :
-[x] Quoicoubeh
-[ ] Baka
-[ ] Apagnan 
+- [x] Quoicoubeh
+- [ ] Baka
+- [ ] Apagnan 
