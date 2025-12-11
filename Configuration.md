@@ -3,7 +3,7 @@
 
 Ensuite, suivez ces étapes:
 1. Lors de l'installation le logiciel vous demandera les options que vous voulez, activez obligatoirement l'option " quoicoubeh" :
-- [x] Quoicoubeh
-- [ ] Baka
-- [ ] Apagnan 
+- [x] Elise
+- [ ] Maïlys
+- [ ] Ambre
 2. Les options Baka et Apagnan sont secondaires elles ne sont là que pour l'aspect esthétique du logiciel.
